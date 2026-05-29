@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SafeGaurd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f338c8ae82c7d5f76f305d27d50e19ae29935d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("SafeGaurd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SafeGaurd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
