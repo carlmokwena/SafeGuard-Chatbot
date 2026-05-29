@@ -1,0 +1,15 @@
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\bin\Debug\net8.0-windows\SafeGaurd.exe
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\bin\Debug\net8.0-windows\SafeGaurd.deps.json
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\bin\Debug\net8.0-windows\SafeGaurd.runtimeconfig.json
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\bin\Debug\net8.0-windows\SafeGaurd.dll
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\bin\Debug\net8.0-windows\SafeGaurd.pdb
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.AssemblyInfoInputs.cache
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.AssemblyInfo.cs
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.csproj.CoreCompileInputs.cache
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.dll
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\refint\SafeGaurd.dll
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.pdb
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\SafeGaurd.genruntimeconfig.cache
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\obj\Debug\net8.0-windows\ref\SafeGaurd.dll
+C:\Users\Carl Mokwena\Documents\Vscodeprojects\SafeGaurd\bin\Debug\net8.0-windows\greeting.wav
